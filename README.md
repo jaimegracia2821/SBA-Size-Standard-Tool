@@ -1,12 +1,12 @@
 # NAICS Size Standard Impact Tool
 
-Find the federal contractors whose small-business status would change when an SBA size standard moves — and draft a comment to SBA about it.
+Find the federal contractors whose small-business status would change when an SBA size standard moves, and see how each of them competes today.
 
 **[Open the tool →](https://jaimegracia2821.github.io/SBA-Size-Standard-Tool/)**
 
 Runs in your browser. No account, no sign-in, no installation. Type your NAICS codes and the analysis runs against a prepared dataset, or supply your own USAspending extract, which is never uploaded anywhere.
 
-> **Comments close November 20, 2026.** SBA extended both dockets by 60 days. See [Where and when to file](#where-and-when-to-file).
+> **The comment period closed November 20, 2026.** The rule is still a proposal; current size standards apply until SBA publishes a final rule. See [Rulemaking status](#rulemaking-status).
 
 ## What it does
 
@@ -18,7 +18,6 @@ Give it your NAICS codes, or a spending extract from USAspending.gov, and two do
 - **How they win work** — the split between full and open competition and each category of set-aside, per company per fiscal year
 - **A confidence rating** per company, flagging where the estimate is least reliable
 - **A verification checklist** (Word) for signing off on figures before you publish them
-- **A draft comment to SBA**, built from your own numbers, with instructions for where and how to file it
 
 It works on any NAICS code and any pair of thresholds. It ships pre-loaded for the August 2026 proposed rule affecting management consulting (Docket SBA-2026-0199), but nothing about the analysis is specific to that rule.
 
@@ -63,29 +62,11 @@ The tool will not guess a size standard it doesn't have. Codes that look closely
 
 Full instructions are in the [User Guide](https://github.com/jaimegracia2821/SBA-Size-Standard-Tool/blob/main/TWG_Size_Standard_Tool_User_Guide.pdf) (PDF).
 
-## Commenting on a proposed rule
+## Rulemaking status
 
-Agencies must respond to significant comments. Sentiment is not significant; a position backed by data is.
+**The comment periods closed November 20, 2026.** SBA extended both from the original September 21 date ([91 FR 60524](https://www.federalregister.gov/d/2026-19546), September 24, 2026). The rule is still a proposal. Current size standards remain in effect until SBA publishes a final rule with an effective date. Filed comments are public on [Docket SBA-2026-0199](https://www.regulations.gov/docket/SBA-2026-0199) (size standards) and [Docket SBA-2026-0265](https://www.regulations.gov/docket/SBA-2026-0265) (methodology).
 
-The tool drafts a comment around the figures from your run and outputs an unbranded Word document — no header, no footer, no styling — that pastes cleanly into your own letterhead. The draft is composed in your browser; no AI service is called. If you would rather have an AI rewrite it in your own voice, the tool can copy a drafting prompt that already contains your figures and the instruction to cite nothing else.
-
-**The tool takes no position on the rule.** The analysis measures; it does not argue. You choose your position — oppose the increase, support it, support it with modifications, or take no position and submit the data alone — and the argument sections are written to whichever you pick. The section reporting what the award record shows is identical under every position, because the measurement doesn't change with your view of it.
-
-Two things the tool does to protect the filing:
-
-- **It scans the draft and flags any number that doesn't trace back to your authorized figures.** One unsupported figure gets an entire comment discounted.
-- **It tells you which sections to rewrite in your own words.** Sections arguing from the rulemaking record will read alike across filers, and agencies discount identical submissions as a form campaign.
-
-Below the draft, a **How to file** section gives the deadline, a link to the comment form, the mailing address, and instructions for confidential business information. The downloaded comment also ends with a filing line naming the docket, the deadline, and the form link — remove it, with the other closing notes, before you file.
-
-## Where and when to file
-
-**Comments close November 20, 2026.** SBA extended both comment periods by 60 days from the original September 21 date ([91 FR 60524](https://www.federalregister.gov/d/2026-19546), September 24, 2026).
-
-- **Size standards (Docket SBA-2026-0199):** the comment form on the original August 20 notice is disabled. Use the form from the extension notice: [regulations.gov/commenton/SBA-2026-0199-2726](https://www.regulations.gov/commenton/SBA-2026-0199-2726).
-- **Methodology (Docket SBA-2026-0265):** arguments about how SBA derived the standards — including the removal of the ceiling, the productivity adjustment, and the shift to employee-based standards — belong here as well: [regulations.gov/docket/SBA-2026-0265](https://www.regulations.gov/docket/SBA-2026-0265).
-- **By mail or hand delivery:** Ryan Lambert, Associate Administrator, Office of Industrial Base Resilience & Contracting, 409 Third Street SW, Mail Code 6530, Washington, DC 20416. Reference RIN 3245-AI67 or Docket No. SBA-2026-0199.
-- **Confidential business information:** email it separately to GCBDregs@sba.gov, marked and explained. Use "RIN 3245-AI67" in the subject line for the size standards docket — **a capital letter I, not the digit 1** — and "2026 Revised Methodology" for the methodology docket.
+The analysis still applies while SBA finalizes the rule: it shows which firms would enter your codes' set-aside pool, how they win work today, and, because it accepts any pair of thresholds, how that changes if the final number differs from the proposal.
 
 **Three impact estimates are now in the record, and they measure different things.**
 
@@ -95,11 +76,7 @@ Below the draft, a **How to file** section gives the deadline, a link to the com
 | SBA Office of Advocacy (September 17, 2026) | 4,000 to 6,000 small entities could gain small status — a count that includes nonprofits and local governments, not only contractors |
 | SBA [Proposed Size Standard Impact Assessment](https://legacy.sba.gov/sites/default/files/2026-10/Proposed%20Size%20Standard%20Impact%20Assessment%20Report.pdf) (October 1, 2026) | 1,523 active federal contractors not currently small in any industry could gain small status; 1,401 already small in some industries could become small in more; 2,924 in total. SBA derived these by limiting Advocacy's estimate to for-profit businesses |
 
-SBA's October figures revise the 37,002 in the proposed rule. If your comment cites any of these, name its source, and don't present the 37,002 as SBA's current estimate. The tool's comment drafter lists all three with their sources, and its AI drafting prompt requires the same.
-
-**SBA also asked for comment on four specific questions** in the October 1 assessment: whether to keep the employee or receipts designation of individual exceptions; whether to set the size standard of retained exceptions in line with the relevant increase; whether to keep footnotes; and whether to update the 500-employee nonmanufacturer size standard in 13 CFR 121.406(b) to reflect the proposed employee-based standards.
-
-Check the docket for current status before you file. Deadlines and links can change again.
+SBA's October figures revise the 37,002 in the proposed rule. If you cite any of these, name its source, and don't present the 37,002 as SBA's current estimate.
 
 ## Privacy
 
@@ -125,7 +102,7 @@ You can also download `index.html` and open it from your own disk. With your own
 
 Copyright © 2026 The Wolverine Group, Inc. All rights reserved.
 
-Provided free of charge for use in analyzing and commenting on SBA Docket SBA-2026-0199 and the companion methodology docket SBA-2026-0265. Comments close November 20, 2026.
+Provided free of charge for use in analyzing the effect of size standard changes.
 
 ## Disclaimer
 
@@ -133,6 +110,6 @@ This tool is provided by The Wolverine Group, Inc. for general informational and
 
 The tool produces estimates derived from public federal spending data. It does not and cannot determine any firm's size status under the Small Business Act or 13 CFR Part 121, and its output is not a size determination, a size certification, or a substitute for either. Size standards, size determinations, affiliation, and eligibility rest with the U.S. Small Business Administration and the contracting officer, and turn on facts not present in this data.
 
-Proposed rules are subject to change or withdrawal and confer no rights. Nothing here should be read as a recommendation to alter a size representation, certification, teaming arrangement, or bid strategy. Verify every threshold and citation against primary sources, and have any regulatory submission or business decision reviewed by qualified legal counsel, and where appropriate a financial or tax professional, before acting.
+Proposed rules are subject to change or withdrawal and confer no rights. Nothing here should be read as a recommendation to alter a size representation, certification, teaming arrangement, or bid strategy. Verify every threshold and citation against primary sources, and have any business decision reviewed by qualified legal counsel, and where appropriate a financial or tax professional, before acting.
 
 The Wolverine Group, Inc. makes no representations or warranties as to the accuracy, completeness, or suitability of this material for your situation, and disclaims, to the fullest extent permitted by law, any liability for decisions made or actions taken in reliance on it. You remain solely responsible for your own business decisions.
