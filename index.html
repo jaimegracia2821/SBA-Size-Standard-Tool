@@ -4,10 +4,9 @@
   NAICS Size Standard Impact Tool
   Copyright (c) 2026 The Wolverine Group, Inc. All rights reserved.
 
-  Provided free of charge for use in analyzing and commenting on SBA Docket
-  SBA-2026-0199 (Small Business Size Standards) and SBA-2026-0265. Comments
-  close November 20, 2026 (extended from September 21 by 91 FR 60524,
-  September 24, 2026).
+  Provided free of charge for use in analyzing the effect of size standard
+  changes, including SBA's proposed rule (Docket SBA-2026-0199, RIN 3245-AI67).
+  The comment periods on that docket and on SBA-2026-0265 closed November 20, 2026.
 
   NOT LEGAL ADVICE. Output is an estimate derived from public federal spending
   data. It is not a size determination or certification under the Small Business
@@ -15,7 +14,7 @@
   officer. See the full notice in the interface.
 
   Third-party components loaded at runtime, each under its own license:
-  SheetJS Community Edition (Apache-2.0), JSZip, jsPDF.
+  SheetJS Community Edition (Apache-2.0), JSZip.
 -->
 <html lang="en">
 <head>
@@ -179,9 +178,9 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
     sends only the codes you type. All analysis runs on your own machine.
     <br><br><b style="color:#C9D6EC">Estimates, not determinations.</b> Not legal advice. Size
     determinations rest with SBA and the contracting officer.
-    <br><br>© 2026 The Wolverine Group, Inc. All rights reserved. Free to use for comment on
-    SBA Docket SBA-2026-0199, which closes 20 November 2026.
-    <br><br>Built with SheetJS CE (Apache-2.0), JSZip, and jsPDF.</footer>
+    <br><br>© 2026 The Wolverine Group, Inc. All rights reserved. Free to use for analyzing the
+    effect of size standard changes.
+    <br><br>Built with SheetJS CE (Apache-2.0) and JSZip.</footer>
 </nav>
 
 <main>
@@ -327,87 +326,6 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
     <button id="dlCsv"><b>Cohort list (.csv)</b><small>One row per company in the band</small></button>
     <button id="dlPdf"><b>Verification checklist (.docx)</b><small>Sign-off form to complete
       before publishing any figure</small></button>
-  </div>
-
-  <h3>Draft a comment to SBA</h3>
-  <p style="max-width:72ch">Agencies must respond to significant comments. Sentiment is not
-    significant; a position backed by data is. Choose the position you want to take, and the
-    tool drafts a comment around the figures from your run. The output is an unbranded Word
-    document you can paste into your own letterhead. It runs entirely in your browser — no
-    account, no sign-in, nothing sent anywhere.</p>
-  <div class="note"><b>The tool takes no position on the rule.</b> The analysis measures; it
-    does not argue. The position below is yours, and the argument sections are written to it.
-    Read the draft before you file it — the words are submitted under your name, not ours.</div>
-  <div class="card">
-    <div style="margin-bottom:16px">
-      <label for="cPos">Your position on the proposed rule</label>
-      <select id="cPos">
-        <option value="oppose">Oppose the proposed increase</option>
-        <option value="support">Support the proposed increase</option>
-        <option value="modify">Support the increase with modifications</option>
-        <option value="data" selected>Take no position — submit data only</option>
-      </select>
-      <div class="hint">Every option produces the same measured findings in section 3. Only the
-        argument sections change.</div>
-    </div>
-    <div class="grid">
-      <div><label for="cCo">Company type</label>
-        <input type="text" id="cCo" placeholder="e.g. Management Consulting firm"></div>
-      <div><label for="cRec">Five-year average receipts</label>
-        <input type="number" id="cRec" placeholder="e.g. 41200000"></div>
-      <div><label for="cEmp">Employees</label>
-        <input type="number" id="cEmp" placeholder="e.g. 210"></div>
-      <div><label for="cNaics">Your primary NAICS</label>
-        <input type="text" id="cNaics" placeholder="e.g. 541611"></div>
-      <div><label for="cYrs">Years in the federal market</label>
-        <input type="number" id="cYrs" placeholder="e.g. 18"></div>
-      <div><label for="cDisp">Set-aside dollars in the affected market</label>
-        <input type="number" id="cDisp" placeholder="e.g. 8400000">
-        <div class="hint">From your own records. How it is characterized follows your position.
-          Type zero if you have not computed it.</div></div>
-    </div>
-    <div class="note warn" style="margin-bottom:0"><b>Every figure in a comment must be one you
-      can source.</b> One bad number gets the whole submission discounted. The tool cites only
-      the figures from your run and the ones you enter here, and flags anything in the draft it
-      cannot trace.</div>
-    <div class="row" style="margin-top:16px">
-      <button class="gold" id="draftLetter">Draft the comment</button>
-      <span id="letterMsg" class="hint" style="margin:0"></span>
-    </div>
-    <div id="letterOut"></div>
-  </div>
-
-  <h3>How to file</h3>
-  <div class="card">
-    <p style="margin-top:0"><b>Comments close <span class="js-close">20 November 2026</span>.</b>
-      SBA extended the original 21 September deadline by 60 days for both dockets
-      (91 FR 60524, 24 September 2026). Comments are posted publicly.</p>
-    <div class="row" style="margin-top:14px">
-      <a class="btn" href="https://www.regulations.gov/commenton/SBA-2026-0199-2726"
-         target="_blank" rel="noopener">File on regulations.gov &rarr;</a>
-      <a class="btn ghost" href="https://www.regulations.gov/docket/SBA-2026-0265"
-         target="_blank" rel="noopener">Methodology docket &rarr;</a>
-    </div>
-    <div class="grid" style="margin-top:20px">
-      <div><label>Online</label>
-        <p class="hint" style="margin-top:0">Use the button above. If you navigate there yourself,
-          search for Docket No. SBA-2026-0199 or RIN 3245-AI67. The comment link on the original
-          20 August Federal Register notice no longer works.</p></div>
-      <div><label>By mail or hand delivery</label>
-        <p class="hint" style="margin-top:0">Ryan Lambert, Associate Administrator, Office of
-          Industrial Base Resilience &amp; Contracting, 409 Third Street SW, Mail Code 6530,
-          Washington, DC 20416. Reference RIN 3245-AI67 or Docket No. SBA-2026-0199.</p></div>
-    </div>
-    <div class="note" style="margin-bottom:0"><b>Confidential business information.</b> Send it
-      separately to GCBDregs@sba.gov with &ldquo;RIN 3245-AI67&rdquo; in the subject line (a
-      capital letter I, not the digit 1), marked and explained, for SBA to review before any
-      release.</div>
-    <div class="note" style="margin-bottom:0"><b>The methodology has its own docket.</b>
-      Arguments about how SBA derived the standards &mdash; including the removal of the ceiling,
-      the productivity adjustment, and the shift to employee-based standards &mdash; also belong
-      on Docket SBA-2026-0265, which closes the same day. For confidential business information
-      on the methodology, email GCBDregs@sba.gov with &ldquo;2026 Revised Methodology&rdquo; in
-      the subject line.</div>
   </div>
 
   <h3>Companies in the band</h3>
@@ -568,289 +486,6 @@ function pack(documentXml) {
 }
 
 root.DocX = { run, para, spacer, table, build, pack, esc };
-
-})(typeof module !== 'undefined' && module.exports ? module.exports : (this.window = this.window || this));
-</script>
-<script>/* Composes the five-section comment deterministically, in the browser, with no
-   network call.
-
-   THE TOOL TAKES NO POSITION ON THE RULE. The filer chooses one and the argument
-   sections are written to it. The measured findings in section 3 are identical
-   across every position; only the lead-in sentence differs, because the data
-   does not change with the filer's view of it. Sections 1, 3 and 5 are built from the filer's own figures and
-   differ between filers. Sections 2 and 4 are record-based arguments that will
-   read alike across submissions — the tool says so and tells the filer to
-   rewrite them, because identical prose is what gets a comment discounted. */
-(function (root) {
-'use strict';
-
-const usd = v => v == null ? null : (v >= 1e9 ? '$' + (v / 1e9).toFixed(2) + ' billion'
-  : v >= 1e6 ? '$' + (v / 1e6).toFixed(1) + ' million' : '$' + Math.round(v).toLocaleString());
-const n = v => Number(v).toLocaleString();
-
-const POSITIONS = {
-  oppose:  { label: 'Oppose the proposed increase' },
-  support: { label: 'Support the proposed increase' },
-  modify:  { label: 'Support the increase with modifications' },
-  data:    { label: 'Take no position \u2014 submit data only' }
-};
-
-function compose(o) {
-  const pos = POSITIONS[o.position] ? o.position : 'data';
-  // o: {companyType, naics, years, receipts, employees, displacement,
-  //     inBand, above, boundary, cohortObl, medianUnres, ge95, population,
-  //     scope[], fyWindow[], lower, hi}
-  const S = [];
-  const firmNaics = o.naics || (o.scope && o.scope[0]) || 'the analyzed code';
-  const co = o.companyType || 'a small business';
-  const winTxt = o.fyWindow && o.fyWindow.length
-    ? 'FY' + o.fyWindow[0] + ' through FY' + o.fyWindow[o.fyWindow.length - 1] : 'the analyzed period';
-  const loTxt = usd(o.lower), hiTxt = usd(o.hi);
-
-  /* ---- 1. Standing and stake ---- */
-  const who = 'We are ' + co + ' competing under NAICS ' + firmNaics
-    + (o.years ? ', with ' + n(o.years) + ' years in the federal market' : '')
-    + (o.receipts ? ' and ' + usd(o.receipts) + ' in five-year average annual receipts' : '')
-    + (o.employees ? ' across ' + n(o.employees) + ' employees' : '') + '.';
-  const stake = {
-    oppose: 'Raising the size standard for this industry group to ' + hiTxt + ' would place us '
-      + 'in direct competition, inside the small business set-aside pool, with firms whose '
-      + 'federal contract volume is a multiple of our own, and we submit these comments in '
-      + 'opposition on the basis of our own analysis of the public award record.',
-    support: 'Raising the size standard for this industry group to ' + hiTxt + ' would allow '
-      + 'firms that have outgrown an outdated threshold to continue competing as small '
-      + 'businesses, and we submit these comments in support on the basis of our own analysis '
-      + 'of the public award record.',
-    modify: 'Raising the size standard for this industry group to ' + hiTxt + ' addresses a '
-      + 'threshold that has not kept pace with the market, but the single group-wide figure as '
-      + 'proposed creates problems the record does not address. We submit these comments in '
-      + 'support of the change with modifications, on the basis of our own analysis of the '
-      + 'public award record.',
-    data: 'We take no position for or against the proposed change. We submit the analysis below '
-      + 'so that it is available on the record, because we have not seen this measurement '
-      + 'published elsewhere and it bears on the effects SBA is required to consider.'
-  }[pos];
-  S.push(['1. Standing and stake', who + ' ' + stake]);
-
-  /* ---- 2. The 45 industries where no reduction is proposed ---- */
-  S.push({
-    oppose: ['2. The decision not to reduce any standard is inconsistent with the record',
-      'SBA states that it proposes not to reduce any size standard that retains the same '
-      + 'measure, including in the 45 industries where its own analysis supported a decrease. '
-      + 'That decision cannot be reconciled with the basis given for the increases. The same '
-      + 'revised methodology, applied to the same data, produces both results. If the '
-      + 'methodology is sound enough to justify raising a threshold by an order of magnitude, '
-      + 'it is sound enough to justify lowering one; if it is not reliable where it points '
-      + 'downward, SBA has not explained why it is reliable where it points upward.\n\n'
-      + 'Applying an analytical method only where its output favors larger firms is outcome '
-      + 'selection, not reasoned decisionmaking. We ask SBA to either implement the decreases '
-      + 'its analysis supports, or state on the record the specific factors that make the '
-      + 'methodology unreliable in those 45 industries and explain why those same factors do '
-      + 'not undermine the increases proposed elsewhere. A general statement that SBA is '
-      + 'exercising discretion does not answer the question, because the exercise of discretion '
-      + 'is what requires explanation.'],
-    support: ['2. The decision not to reduce any standard is appropriate and should be retained',
-      'SBA proposes not to reduce any size standard that retains the same measure, including in '
-      + 'the 45 industries where its own analysis supported a decrease. We support that decision '
-      + 'and ask that it be retained in the final rule.\n\n'
-      + 'Size standards function as planning assumptions. Firms make hiring, facility, and '
-      + 'capital decisions years ahead on the basis of the pool they expect to compete in, and a '
-      + 'reduction removes eligibility from firms that have already committed against it. The '
-      + 'effect is asymmetric: a firm that gains eligibility gains an opportunity, while a firm '
-      + 'that loses it loses a business line already built. We ask SBA to state that reasoning '
-      + 'expressly in the final rule, so the decision rests on a stated rationale rather than on '
-      + 'the absence of one, which would leave it vulnerable on review.'],
-    modify: ['2. The asymmetric treatment of increases and decreases needs a stated rationale',
-      'SBA proposes not to reduce any size standard that retains the same measure, including in '
-      + 'the 45 industries where its own analysis supported a decrease. We do not object to that '
-      + 'outcome, and there are sound reasons for it: firms plan against the pool they expect to '
-      + 'compete in, and withdrawing eligibility disrupts commitments already made.\n\n'
-      + 'The difficulty is that the rule does not say so. As drafted, the same methodology '
-      + 'applied to the same data produces increases that are adopted and decreases that are '
-      + 'not, with no stated basis for the distinction. That is a vulnerability on review and it '
-      + 'invites the objection that the method was applied selectively. We ask SBA to state '
-      + 'expressly why stability weighs against implementing the decreases, and to explain why '
-      + 'the same considerations do not qualify the increases.'],
-    data: ['2. Observation: increases and decreases are treated differently in the record',
-      'SBA proposes not to reduce any size standard that retains the same measure, including in '
-      + 'the 45 industries where its own analysis supported a decrease. We note the asymmetry '
-      + 'without arguing for a particular resolution. The same revised methodology, applied to '
-      + 'the same data, produces both results, and the record as published does not state the '
-      + 'basis for adopting one direction and not the other.\n\n'
-      + 'We raise it because the basis matters to how the derived standards should be read, '
-      + 'whichever way SBA resolves it, and because a stated rationale would make the final rule '
-      + 'more defensible than an unstated one.']
-  }[pos]);
-
-  /* 3 — firm-level displacement, built from the filer's own figures */
-  const d = [{
-    oppose: 'The following is drawn from the public award record and bears on the competitive '
-      + 'effects of the proposed change.',
-    support: 'The following is drawn from the public award record and shows the size of the '
-      + 'population the proposed change would affect.',
-    modify: 'The following is drawn from the public award record and identifies the specific '
-      + 'feature of the proposal that our modification addresses.',
-    data: 'The following is drawn from the public award record and is offered without argument, '
-      + 'for SBA to weigh as it sees fit.'
-  }[pos]];
-  d.push('We analyzed prime contract transactions reported to USAspending for NAICS '
-    + (o.scope || []).join(', ') + ' across ' + winTxt + ', covering ' + n(o.population)
-    + ' distinct contracting entities after consolidating affiliated identifiers.');
-  d.push('Applying the current standard of ' + loTxt + ' and the proposed standard of ' + hiTxt
-    + ', ' + n(o.inBand) + ' firms fall between the two thresholds on federal prime contract '
-    + 'obligations alone. Those firms accounted for ' + usd(o.cohortObl)
-    + ' in obligations over the period. A further ' + n(o.above) + ' exceed the proposed '
-    + 'threshold on federal obligations alone and would remain outside the pool.');
-  d.push('The competitive character of that group is the material finding. The median share of '
-    + 'obligations won through full and open or otherwise unrestricted competition is '
-    + o.medianUnres + ' percent, and ' + n(o.ge95) + ' of the ' + n(o.inBand)
-    + ' firms took at least 95 percent of their obligations that way. These are firms that have '
-    + 'competed successfully in unrestricted procurement and would be entering the set-aside '
-    + 'pool for the first time rather than moving between small business pools.');
-  if (o.displacement) {
-    d.push(pos === 'support' || pos === 'data'
-      ? 'Against our own pipeline we identify ' + usd(o.displacement) + ' in set-aside '
-        + 'obligations in the affected market. That figure is drawn from our records.'
-      : 'Against our own pipeline we project ' + usd(o.displacement) + ' in set-aside '
-        + 'obligations at risk of displacement. That figure is drawn from our records and '
-        + 'reflects opportunities we would expect to face these firms on directly.');
-  } else {
-    d.push('[Insert your own figure here, drawn from your pipeline or award history, and state '
-      + 'how you derived it. A firm-specific number is what makes this section evidence rather '
-      + 'than assertion.]');
-  }
-  d.push('One qualification, stated plainly because it bears on the weight of this evidence: '
-    + 'these figures are federal prime contract obligations, not receipts as defined at 13 CFR '
-    + '121.104. Receipts include commercial revenue, subcontract revenue, and the revenue of '
-    + 'affiliates, none of which appear in the public award record. The cohort identified above '
-    + 'is therefore a lower bound on the population whose status would change, and the firms at '
-    + 'the top of it are the least likely to actually re-enter the pool.');
-  S.push(['3. What the award record shows in our market', d.join('\n\n')]);
-
-  /* ---- 4. Simultaneous issuance of the methodology and the derived standards ---- */
-  S.push({
-    oppose: ['4. The methodology and the standards derived from it should not be finalized together',
-      'SBA published the revised methodology and the standards derived from it on the same day, '
-      + 'under a single comment period, and states that the methodology analysis is incorporated '
-      + 'into the rule. This forecloses meaningful comment on the methodology itself. A '
-      + 'commenter who believes the derivation is flawed must critique the derivation and its '
-      + 'output simultaneously, without knowing which elements SBA will retain, and without an '
-      + 'opportunity to comment on standards recalculated under a corrected method.\n\n'
-      + 'The consequence is practical, not merely procedural. Two changes drive the magnitude of '
-      + 'the increases: removal of the ceiling that previously capped receipts-based standards, '
-      + 'and the addition of a productivity adjustment. Neither has been separately tested '
-      + 'against comment. If either is revised, every derived standard changes, and the public '
-      + 'will have had no opportunity to comment on the standards that actually result.\n\n'
-      + 'We request that SBA resolve the methodology docket first, publish the standards derived '
-      + 'from the finalized methodology, and provide a further opportunity for comment before '
-      + 'they take effect.'],
-    support: ['4. The rule should be finalized without procedural delay',
-      'SBA published the revised methodology and the standards derived from it together, under a '
-      + 'single comment period. We support proceeding on that basis. The methodology and its '
-      + 'output appear in the same record, commenters can see how each standard was derived, and '
-      + 'separating them would add a full rulemaking cycle without improving the information '
-      + 'available.\n\n'
-      + 'Delay is not neutral. For every month the current thresholds remain in force, firms the '
-      + 'revised analysis identifies as small continue to be excluded from the pool. We ask SBA '
-      + 'to complete this rulemaking on the current schedule, and to state in the final rule that '
-      + 'the methodology record was open to comment alongside the derived standards, so that the '
-      + 'procedural sufficiency of this approach is addressed rather than assumed.'],
-    modify: ['4. The methodology should be resolved on the record before the standards take effect',
-      'SBA published the revised methodology and the standards derived from it together, under a '
-      + 'single comment period. We do not ask SBA to withdraw the rule or restart the process. We '
-      + 'ask that the methodology comments be resolved and addressed on the record before the '
-      + 'derived standards take effect.\n\n'
-      + 'Two changes drive the magnitude of the increases: removal of the ceiling that previously '
-      + 'capped receipts-based standards, and the addition of a productivity adjustment. If '
-      + 'either is revised in response to comment, every derived standard changes. A final rule '
-      + 'that responds to the methodology comments and then states the resulting standards, with '
-      + 'a short confirmation period, would hold to substantially the same timeline while curing '
-      + 'the procedural gap.'],
-    data: ['4. Observation: the methodology and the derived standards share one comment period',
-      'SBA published the revised methodology and the standards derived from it on the same day, '
-      + 'under a single comment period, and states that the methodology analysis is incorporated '
-      + 'into the rule. We note the structure without asking for a particular remedy.\n\n'
-      + 'The practical consequence is that comments on the derivation and comments on its output '
-      + 'arrive together. Two changes drive the magnitude of the increases: removal of the '
-      + 'ceiling on receipts-based standards, and the addition of a productivity adjustment. If '
-      + 'either is revised in response to comment, the derived standards change. We note this so '
-      + 'the record reflects the dependency.']
-  }[pos]);
-
-  /* ---- 5. What the filer asks SBA to do ---- */
-  const t1 = Math.round(o.hi * 0.25 / 1e6) * 1e6;
-  const t2 = Math.round(o.hi * 0.55 / 1e6) * 1e6;
-  const tierText = '"For each industry group for which a receipts-based size standard is '
-    + 'established under this section, the standard shall be expressed in three tiers. Tier 1 '
-    + 'shall consist of concerns whose average annual receipts do not exceed ' + usd(t1)
-    + '. Tier 2 shall consist of concerns whose average annual receipts exceed ' + usd(t1)
-    + ' but do not exceed ' + usd(t2) + '. Tier 3 shall consist of concerns whose average annual '
-    + 'receipts exceed ' + usd(t2) + ' but do not exceed ' + hiTxt + '. A concern in any tier '
-    + 'qualifies as a small business concern for the industry group. A contracting officer '
-    + 'setting aside a requirement under part 125 of this chapter may restrict the set-aside to '
-    + 'concerns in a specified tier where the contracting officer determines that competition '
-    + 'among concerns in that tier is adequate, and shall document that determination in the '
-    + 'contract file."';
-  const tierNote = 'The tier boundaries above are illustrative and derived proportionally from '
-    + 'the proposed threshold; SBA is better positioned to set them from the underlying receipts '
-    + 'distribution.';
-
-  S.push({
-    oppose: ['5. A specific alternative: tiered thresholds within each industry group',
-      'A single group-wide threshold of ' + hiTxt + ' treats a firm at ' + loTxt + ' and a firm '
-      + 'at ' + hiTxt + ' as equivalent competitors. They are not. If SBA proceeds, we propose '
-      + 'tiered thresholds within each industry group, so that set-asides can be scoped to a '
-      + 'tier rather than to the whole group. SBA could adopt language along the following lines '
-      + 'in 13 CFR 121.201:\n\n' + tierText + '\n\n'
-      + 'This preserves the effect SBA intends, which is to return capable firms to the small '
-      + 'business pool, while giving contracting officers a means of preventing the largest '
-      + 'newly eligible firms from absorbing requirements scaled for much smaller ones. It '
-      + 'requires no change to the methodology and no reduction in any threshold. ' + tierNote],
-    support: ['5. What we ask SBA to do',
-      'We ask SBA to adopt the proposed standard of ' + hiTxt + ' for this industry group as '
-      + 'published, and to add a review provision so the threshold does not again fall out of '
-      + 'step with the market. SBA could adopt language along the following lines in 13 CFR '
-      + '121.201:\n\n'
-      + '"Each receipts-based size standard established under this section shall be reviewed not '
-      + 'less than every five years and adjusted for inflation not less than every two years. '
-      + 'SBA shall publish the result of each review, including any determination that no '
-      + 'adjustment is warranted and the basis for that determination."\n\n'
-      + 'The value of the proposed increase depends on it not becoming stale. A scheduled review '
-      + 'with a published result, including a published no-change determination, would keep the '
-      + 'standards current without requiring a full rulemaking each cycle, and would give firms '
-      + 'a predictable basis for planning.'],
-    modify: ['5. A specific modification: tiered thresholds within each industry group',
-      'We support raising the threshold. Our concern is the single group-wide figure. A standard '
-      + 'of ' + hiTxt + ' treats a firm at ' + loTxt + ' and a firm at ' + hiTxt + ' as '
-      + 'equivalent competitors, and contracting officers have no mechanism to distinguish '
-      + 'between them. We propose tiered thresholds within each industry group. SBA could adopt '
-      + 'language along the following lines in 13 CFR 121.201:\n\n' + tierText + '\n\n'
-      + 'This preserves the effect SBA intends while giving contracting officers a means of '
-      + 'scoping a requirement to firms of comparable scale. It requires no change to the '
-      + 'methodology and no reduction in any threshold. ' + tierNote],
-    data: ['5. What we ask SBA to consider',
-      'We make no recommendation on the threshold itself. We ask only that SBA consider, in '
-      + 'whatever direction it resolves this rulemaking, whether a single group-wide figure is '
-      + 'the right instrument, given that it treats a firm at ' + loTxt + ' and a firm at '
-      + hiTxt + ' as equivalent competitors within the same set-aside pool.\n\n'
-      + 'One structural option, offered without advocacy, is tiered thresholds within each '
-      + 'industry group, under which a contracting officer could scope a set-aside to a tier '
-      + 'where competition within that tier is adequate. Such an approach would require no '
-      + 'change to the methodology and no reduction in any threshold. We have not modeled its '
-      + 'effects and do not assert that it is preferable; we note it as a design the record does '
-      + 'not currently address.\n\n'
-      + 'We are willing to make our underlying analysis available to SBA on request.']
-  }[pos]);
-
-  const words = S.reduce((a, s) => a + s[1].split(/\s+/).length, 0);
-  const derived = (pos === 'oppose' || pos === 'modify') ? [
-    ['D1', 'Illustrative Tier 1 ceiling, derived as 25 percent of the proposed standard', t1, 'usd'],
-    ['D2', 'Illustrative Tier 2 ceiling, derived as 55 percent of the proposed standard', t2, 'usd']
-  ] : [];
-  return { sections: S, words, derived, position: pos, positionLabel: POSITIONS[pos].label };
-}
-
-root.LetterComposer = { compose, POSITIONS };
 
 })(typeof module !== 'undefined' && module.exports ? module.exports : (this.window = this.window || this));
 </script>
@@ -1323,13 +958,12 @@ const $ = s => document.querySelector(s);
 
 /* Notice carried into every downloaded artifact, so it survives being emailed on. */
 const LOGO_URI = 'data:image/png;base64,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';
-/* Extended from 21 September by 91 FR 60524 (24 September 2026). The prepared
-   dataset carries its own comments_close field; this constant is what the page shows. */
-const COMMENTS_CLOSE = '20 November 2026';
-document.querySelectorAll('.js-close').forEach(el => { el.textContent = COMMENTS_CLOSE; });
+/* Comment periods on both dockets closed November 20, 2026 (extended from
+   September 21 by 91 FR 60524, September 24, 2026). Shown with the proposed-standard citation. */
+const COMMENTS_CLOSE = 'November 20, 2026';
 const COPYRIGHT = '(c) 2026 The Wolverine Group, Inc. All rights reserved.';
-const GRANT = 'Provided free of charge for use in analyzing and commenting on SBA Docket '
-  + 'SBA-2026-0199. Comments close ' + COMMENTS_CLOSE + '.';
+const GRANT = 'Provided free of charge for use in analyzing the effect of size standard '
+  + 'changes.';
 const SHORT_DISC = 'ESTIMATE, NOT A DETERMINATION. This file was produced from federal prime '
   + 'contract obligations only. SBA size standards are based on total company receipts from all '
   + 'sources over five fiscal years, including affiliates (13 CFR 121.104). Commercial revenue, '
@@ -1644,7 +1278,7 @@ function renderStandards() {
     out += '<div class="hint">Current standards: 13 CFR 121.201, as held by MakeGov, read '
       + m.generated.slice(0, 10) + '.'
       + (cit ? ' Proposed standard: ' + cit.citation + ', ' + cit.title + ' (RIN ' + cit.rin
-          + ', Docket ' + cit.docket + '), comments close ' + COMMENTS_CLOSE
+          + ', Docket ' + cit.docket + '), comment period closed ' + COMMENTS_CLOSE
           + '. That rule sets one standard per 4- or 5-digit NAICS group and publishes the table '
           + 'as page images, so these figures are transcribed — confirm against the notice.' : '')
       + '</div>';
@@ -1893,7 +1527,7 @@ $('#dlPdf').addEventListener('click', () => {
     D.para({ runs: [{ t: 'NAICS Size Standard Impact Tool', b: true, color: NAVY, sz: 24 }],
       after: 220, ruleBelow: true, ruleColor: GOLD }),
     D.para({ runs: [{ t: 'Complete this before any figure from this run is published, briefed, '
-      + 'or filed. Enter the value you independently read from the source document, not the '
+      + 'or shared. Enter the value you independently read from the source document, not the '
       + 'value printed here. Two different people must sign.', sz: 21 }], after: 60 }),
 
     H(1, 'RUN PARAMETERS'),
@@ -1944,304 +1578,6 @@ $('#dlPdf').addEventListener('click', () => {
     .catch(err => { console.error(err); alert('The checklist could not be built: ' + err.message); });
 });
 
-/* ---------- SBA comment letter ---------- */
-
-function letterFigures() {
-  const r = state.result, cfg = state.cfg;
-  const inb = r.cohort.filter(c => c.cohort_flag === 'IN_BAND');
-  const num = id => { const v = parseFloat(($('#' + id).value || '').replace(/[$,]/g, ''));
-    return isNaN(v) ? null : v; };
-  const run = [
-    ['A1', 'Firms whose federal obligations fall between the current and proposed thresholds',
-      inb.length, 'count'],
-    ['A2', 'Firms already above the proposed threshold',
-      r.cohort.filter(c => c.cohort_flag === 'ABOVE').length, 'count'],
-    ['A3', 'Combined obligations of that cohort over the analysis window',
-      Math.round(inb.reduce((s, c) => s + c.fy_total_obl, 0)), 'usd'],
-    ['A4', 'Median share of cohort obligations won through unrestricted competition',
-      inb.length ? inb.map(c => c.unrestricted_share_pct).sort((a, b) => a - b)[Math.floor(inb.length / 2)] : 0, 'pct'],
-    ['A5', 'Cohort firms taking at least 95 percent of obligations through unrestricted competition',
-      inb.filter(c => c.unrestricted_share_pct >= 95).length, 'count'],
-    ['A6', 'Distinct firms in the analyzed population', r.cohort.length, 'count'],
-    ['A7', 'Current size standard applied', Math.min(...Object.values(cfg.lower)), 'usd'],
-    ['A8', 'Proposed size standard applied', cfg.hi, 'usd']
-  ];
-  const firm = [];
-  const rec = num('cRec'), emp = num('cEmp'), yrs = num('cYrs'), disp = num('cDisp');
-  if (rec) firm.push(['F1', 'Our five-year average annual receipts', rec, 'usd']);
-  if (emp) firm.push(['F2', 'Our employee count', emp, 'count']);
-  if (yrs) firm.push(['F3', 'Years in the federal market', yrs, 'count']);
-  if (disp) firm.push(['F4', 'Set-aside obligations we project at risk of displacement', disp, 'usd']);
-  const record = [
-    ['R1', 'Industries where SBA\u2019s own analysis supported a decrease but none is proposed', 45, 'count'],
-    ['R2', 'Net increase in firms classified as small under the proposal (proposed rule, '
-      + '91 FR 53741)', 114541, 'count'],
-    ['R3', 'Firms holding FY2025 contracts that would become newly eligible (proposed rule\u2019s '
-      + 'original estimate, since revised by SBA; see R8\u2013R10)', 37002, 'count'],
-    ['R4', 'FY2025 obligations held by those firms (proposed rule\u2019s original estimate)',
-      71000000000, 'usd'],
-    ['R5', 'Receipts-based size standards under current rules', 496, 'count'],
-    ['R6', 'Receipts-based size standards under the proposal', 129, 'count'],
-    ['R7', 'Receipts averaging period for federal contracting (13 CFR 121.104)', 5, 'count'],
-    /* SBA revised its contractor estimate after the proposed rule. These replace R3 as SBA's
-       current figures; R3 and R4 stay so a filer citing the rule's own number can source it. */
-    ['R8', 'Active federal contractors not currently small in any industry that could gain small '
-      + 'status (SBA revised estimate, ' + IMPACT_REPORT + ')', 1523, 'count'],
-    ['R9', 'Active federal contractors already small in some industries that could become small '
-      + 'in additional industries (SBA revised estimate, ' + IMPACT_REPORT + ')', 1401, 'count'],
-    ['R10', 'Active federal contractors that could benefit from new or expanded small-business '
-      + 'eligibility (SBA revised estimate, ' + IMPACT_REPORT + ')', 2924, 'count'],
-    ['R11', 'Small entities that could gain small status, low end of range; includes nonprofits '
-      + 'and local governments (SBA Office of Advocacy, 17 September 2026)', 4000, 'count'],
-    ['R12', 'Same estimate, high end of range (SBA Office of Advocacy, 17 September 2026)',
-      6000, 'count']
-  ];
-  return { run, firm, record, all: run.concat(firm, record) };
-}
-
-const IMPACT_REPORT = 'Proposed Size Standard Impact Assessment, 1 October 2026';
-const IMPACT_REPORT_URL = 'https://legacy.sba.gov/sites/default/files/2026-10/'
-  + 'Proposed%20Size%20Standard%20Impact%20Assessment%20Report.pdf';
-
-const fmtFig = (v, kind) => kind === 'usd' ? money(v) : (kind === 'pct' ? v + ' percent' : String(v));
-
-function buildLetterPrompt(F) {
-  const cfg = state.cfg;
-  const rows = F.all.map(f => '  ' + f[0] + '. ' + f[1] + ': ' + fmtFig(f[2], f[3])).join('\n');
-  return 'You are drafting a public comment on SBA\u2019s proposed rule, Small Business Size '
-    + 'Standards, Docket SBA-2026-0199 (RIN 3245-AI67, 91 FR 53741, August 20, 2026), and the '
-    + 'companion methodology notice, Docket SBA-2026-0265.\n\n'
-    + 'I am ' + (($('#cCo').value || '').trim() || '[COMPANY TYPE NOT SUPPLIED]')
-    + ', primary NAICS ' + (($('#cNaics').value || '').trim() || '[NAICS NOT SUPPLIED]') + '.\n\n'
-    + 'Write a 1,000-word comment structured as follows:\n'
-    + '(1) our standing and stake, in two sentences;\n'
-    + '(2) a specific objection to SBA\u2019s decision not to reduce standards in the 45 '
-    + 'industries its own analysis identified, framed as an internal inconsistency in the '
-    + 'record rather than as disagreement with the outcome;\n'
-    + '(3) our firm-level data showing projected set-aside dollar displacement, using only the '
-    + 'figures below;\n'
-    + '(4) an objection to SBA issuing the revised methodology and the standards derived from '
-    + 'it simultaneously under a single comment period, with a request to reopen the '
-    + 'methodology docket and resolve it before the derived standards are finalized;\n'
-    + '(5) a specific alternative written as regulatory text SBA could adopt in 13 CFR 121.201, '
-    + 'proposing tiered thresholds within each industry group rather than one group-wide figure.\n\n'
-    + 'FIGURE DISCIPLINE, NON-NEGOTIABLE:\n'
-    + '- Cite only the figures listed below. Introduce no number, percentage, dollar amount, '
-    + 'count, or date that is not in this list.\n'
-    + '- Do not round, restate, or derive new figures from them. If a computation is needed, '
-    + 'say so in words and mark it for the filer to compute.\n'
-    + '- Mark anything you cannot source from these inputs inline as [UNSOURCED]. Do not '
-    + 'estimate and do not silently omit it.\n'
-    + '- Where a figure derives from federal contract obligations, do not describe it as '
-    + 'receipts or as a size determination.\n\n'
-    + 'STYLE: plain professional English, no rhetorical flourishes, no advocacy adjectives, no '
-    + 'appeals to hardship unsupported by the figures. Agencies must respond to significant '
-    + 'comments; sentiment is not significant, a methodological objection backed by data is. '
-    + 'Write to that standard.\n\n'
-    + 'Output the comment body only. No letterhead, no addresses, no salutation block, no '
-    + 'signature block, no headings other than the five section numbers.\n\n'
-    + 'AUTHORIZED FIGURES\n' + rows + '\n\n'
-    + 'PROVENANCE (state this accurately if you characterize the data): figures beginning A '
-    + 'were computed from USAspending prime contract transactions for NAICS '
-    + cfg.scope.join(', ') + ' over ' + cfg.fyWindow.map(y => 'FY' + y).join(', ')
-    + '. They are federal prime contract obligations, not receipts under 13 CFR 121.104. '
-    + 'Figures beginning F were supplied by the filer. Figures beginning R are from the '
-    + 'rulemaking record, and each names its source in its label: the proposed rule '
-    + '(91 FR 53741), SBA\u2019s ' + IMPACT_REPORT + ' (' + IMPACT_REPORT_URL + '), or the SBA '
-    + 'Office of Advocacy (17 September 2026).\n\n'
-    + 'IMPACT ESTIMATES: R3, R8 to R10, and R11 to R12 are different estimates of who would '
-    + 'gain small status, from different sources and measuring different populations. Whenever '
-    + 'you cite one, name its source in the same sentence. Do not present R3 or R4 as SBA\u2019s '
-    + 'current estimate without saying SBA has since revised it. Do not compare R11 to R12 '
-    + 'with R3; Advocacy\u2019s range counts small entities including nonprofits and local '
-    + 'governments, not federal contractors.';
-}
-
-/* Flag any number in the draft that does not trace to the authorized figures. */
-function scanLetter(text, F) {
-  const ok = F.all.map(f => Number(f[2]));
-  const allow = [45, 95, 15, 5, 121, 125, 201, 104, 8, 2026, 2025, 2024, 2023, 2022, 2021,
-    3245, 199, 265, 53741, 91, 13, 1000, 1, 2, 3, 4, 5, 20, 21]
-    .concat((state.cfg.scope || []).map(Number))
-    .concat([Number(($('#cNaics').value || '').trim())].filter(v => !isNaN(v)));
-  const near = (a, b) => a === b || (Math.max(Math.abs(a), Math.abs(b)) > 0
-    && Math.abs(a - b) / Math.max(Math.abs(a), Math.abs(b)) <= 0.005);
-  const out = [], seen = new Set();
-  const re = /\$\s?[\d,]+(?:\.\d+)?\s*(?:trillion|billion|million)?|\b[\d,]+(?:\.\d+)?\s*(?:trillion|billion|million)\b|\b[\d,]+(?:\.\d+)?\s?%|\b\d[\d,]*(?:\.\d+)?\b/gi;
-  let m;
-  while ((m = re.exec(text)) !== null) {
-    const tok = m[0].trim();
-    let t = tok.toLowerCase().replace(/[$,%]/g, '').trim();
-    let mult = 1;
-    if (/trillion$/.test(t)) { mult = 1e12; t = t.replace(/trillion$/, ''); }
-    else if (/billion$/.test(t)) { mult = 1e9; t = t.replace(/billion$/, ''); }
-    else if (/million$/.test(t)) { mult = 1e6; t = t.replace(/million$/, ''); }
-    const v = parseFloat(t.trim()) * mult;
-    if (isNaN(v) || seen.has(tok)) continue;
-    seen.add(tok);
-    if (ok.some(o => near(v, o)) || allow.some(a => near(v, a))) continue;
-    const s2 = Math.max(0, m.index - 55);
-    out.push({ token: tok, context: text.slice(s2, m.index + tok.length + 55).replace(/\s+/g, ' ') });
-  }
-  if (/\[UNSOURCED\]/i.test(text)) out.push({ token: '[UNSOURCED] marker', context: 'left in the draft' });
-  return out;
-}
-
-function letterDocx(bodyText, F, flagged) {
-  const paras = bodyText.split(/\n{2,}/).map(t => t.trim()).filter(Boolean);
-  const body = [];
-  if (flagged.length) {
-    body.push(D.para({ runs: [{ t: 'REVIEW BEFORE FILING \u2014 delete this notice once resolved.',
-      b: true, sz: 21 }], after: 80 }));
-    body.push(D.para({ runs: [{ t: 'These figures appear in the draft but do not trace to the '
-      + 'authorized list: ' + flagged.map(f => f.token).join(', ')
-      + '. Source each one or remove it. One unsupported number causes the whole comment to be '
-      + 'discounted.', sz: 21 }], after: 260 }));
-  }
-  paras.forEach(t => {
-    const heading = /^\(?\d\)?[.)]?\s+[A-Z]/.test(t) && t.length < 90;
-    body.push(D.para({ runs: [{ t: t, b: heading, sz: 22 }], after: 200, line: 300 }));
-  });
-  body.push(D.spacer(200));
-  body.push(D.para({ runs: [{ t: 'Figures cited', b: true, sz: 22 }], after: 120 }));
-  F.all.forEach(f => body.push(D.para({ runs: [
-    { t: f[0] + '. ', b: true, sz: 20 },
-    { t: f[1] + ': ' + fmtFig(f[2], f[3]), sz: 20 }], after: 60 })));
-  body.push(D.spacer(120));
-  body.push(D.para({ runs: [{ t: 'Figures beginning A were computed from USAspending prime '
-    + 'contract transactions and are federal contract obligations, not receipts under 13 CFR '
-    + '121.104. Figures beginning F were supplied by the filer. Figures beginning R are from '
-    + 'the rulemaking record; each names its source, and SBA\u2019s ' + IMPACT_REPORT
-    + ' is at ' + IMPACT_REPORT_URL + '. Verify each against its source before filing.',
-    sz: 19, i: true }], after: 0 }));
-  return D.pack(D.build(body.join(''), { top: 1440, bottom: 1440, left: 1440, right: 1440 }));
-}
-
-function composeInputs(F) {
-  const r = state.result, cfg = state.cfg;
-  const inb = r.cohort.filter(c => c.cohort_flag === 'IN_BAND');
-  const num = id => { const v = parseFloat(($('#' + id).value || '').replace(/[$,]/g, ''));
-    return isNaN(v) ? null : v; };
-  return {
-    position: $('#cPos').value,
-    companyType: ($('#cCo').value || '').trim(),
-    naics: ($('#cNaics').value || '').trim(),
-    years: num('cYrs'), receipts: num('cRec'), employees: num('cEmp'),
-    displacement: num('cDisp'),
-    inBand: inb.length,
-    above: r.cohort.filter(c => c.cohort_flag === 'ABOVE').length,
-    boundary: inb.filter(c => c.boundary_flag).length,
-    cohortObl: Math.round(inb.reduce((s, c) => s + c.fy_total_obl, 0)),
-    medianUnres: inb.length
-      ? inb.map(c => c.unrestricted_share_pct).sort((a, b) => a - b)[Math.floor(inb.length / 2)] : 0,
-    ge95: inb.filter(c => c.unrestricted_share_pct >= 95).length,
-    population: r.cohort.length,
-    scope: cfg.scope, fyWindow: cfg.fyWindow,
-    lower: Math.min.apply(null, Object.values(cfg.lower)), hi: cfg.hi
-  };
-}
-
-function letterText(draft) {
-  return draft.sections.map(s => s[0] + '\n\n' + s[1]).join('\n\n');
-}
-
-function letterDocx(draft, F, flagged) {
-  const body = [];
-  if (flagged.length) {
-    body.push(D.para({ runs: [{ t: 'REVIEW BEFORE FILING \u2014 delete this notice once resolved.',
-      b: true, sz: 21 }], after: 80 }));
-    body.push(D.para({ runs: [{ t: 'These figures appear in the draft but do not trace to the '
-      + 'authorized list: ' + flagged.map(f => f.token).join(', ') + '. Source each one or '
-      + 'remove it.', sz: 21 }], after: 260 }));
-  }
-  draft.sections.forEach(sec => {
-    body.push(D.para({ runs: [{ t: sec[0], b: true, sz: 22 }], before: 200, after: 120,
-      keepNext: true }));
-    sec[1].split(/\n{2,}/).forEach(t => body.push(
-      D.para({ runs: [{ t: t.trim(), sz: 22 }], after: 200, line: 300 })));
-  });
-  body.push(D.spacer(220));
-  body.push(D.para({ runs: [{ t: 'Figures cited', b: true, sz: 22 }], after: 120 }));
-  F.all.forEach(f => body.push(D.para({ runs: [
-    { t: f[0] + '. ', b: true, sz: 20 },
-    { t: f[1] + ': ' + fmtFig(f[2], f[3]), sz: 20 }], after: 60 })));
-  body.push(D.spacer(120));
-  body.push(D.para({ runs: [{ t: 'Figures beginning A were computed from USAspending prime '
-    + 'contract transactions and are federal contract obligations, not receipts under 13 CFR '
-    + '121.104. Figures beginning F were supplied by the filer. Figures beginning R are from '
-    + 'the rulemaking record; each names its source, and SBA\u2019s ' + IMPACT_REPORT
-    + ' is at ' + IMPACT_REPORT_URL + '. Verify each against its source before filing.',
-    sz: 19, i: true }], after: 0 }));
-  body.push(D.para({ runs: [{ t: 'File at regulations.gov, Docket SBA-2026-0199, by '
-    + COMMENTS_CLOSE + ' (https://www.regulations.gov/commenton/SBA-2026-0199-2726). '
-    + 'Arguments about the methodology also belong on Docket SBA-2026-0265.',
-    sz: 19, b: true }], before: 160, after: 0 }));
-  return D.pack(D.build(body.join(''), { top: 1440, bottom: 1440, left: 1440, right: 1440 }));
-}
-
-$('#draftLetter').addEventListener('click', () => {
-  const out = $('#letterOut'), msg = $('#letterMsg');
-  const F = letterFigures();
-  const inputs = composeInputs(F);
-  const draft = window.LetterComposer.compose(inputs);
-  if (draft.derived) F.all = F.all.concat(draft.derived);
-  const text = letterText(draft);
-  const flagged = scanLetter(text, F);
-  const prompt = buildLetterPrompt(F);
-  msg.textContent = draft.words.toLocaleString() + ' words \u2014 ' + draft.positionLabel + '.';
-
-  const missing = [];
-  if (!inputs.companyType) missing.push('company type');
-  if (!inputs.naics) missing.push('your NAICS code');
-  if (!inputs.displacement) missing.push('your displacement figure');
-
-  out.innerHTML =
-    (missing.length ? '<div class="note warn"><b>Fill in ' + missing.join(', ')
-      + ' for a complete draft.</b> The letter is written around your own figures; the '
-      + 'placeholders left in the text mark where they belong.</div>' : '')
-    + (flagged.length ? '<div class="note warn"><b>' + flagged.length + ' figure(s) in the draft '
-      + 'do not trace to your authorized list.</b> ' + flagged.map(f => esc(f.token)).join(', ')
-      + '</div>' : '')
-    + '<div class="note stop"><b>Read it, then rewrite sections 2 and 4 in your own words.</b> '
-    + 'Those two sections argue from the rulemaking record, so every filer choosing this '
-    + 'position will produce similar text, and agencies discount identical submissions as a form '
-    + 'campaign. Sections 1, 3 and 5 are built from your own figures and are already specific to '
-    + 'you. This comment is filed under your name and states your position, not the position of '
-    + 'whoever built this tool \u2014 do not file anything you would not have written.</div>'
-    + '<div class="row"><button class="gold" id="dlLetter">Download the comment (.docx)</button>'
-    + '<button class="ghost" id="showLetter">Read it here</button>'
-    + '<button class="ghost" id="copyPrompt">Copy the prompt for an AI</button>'
-    + '<a href="https://claude.ai/new" target="_blank" rel="noopener"><button class="ghost">'
-    + 'Open Claude</button></a>'
-    + '<a href="https://chatgpt.com" target="_blank" rel="noopener"><button class="ghost">'
-    + 'Open ChatGPT</button></a></div>'
-    + '<div class="hint" style="margin-top:8px">The draft above is complete and needs no '
-    + 'account. If you would rather have an AI rewrite it in your own voice, copy the prompt '
-    + '\u2014 it already contains your figures and the instruction to cite nothing else.</div>'
-    + '<div id="letterText" style="display:none;white-space:pre-wrap;background:#fff;'
-    + 'border:1px solid var(--line);border-radius:4px;padding:16px;margin-top:12px;'
-    + 'font-size:14px;max-height:440px;overflow:auto"></div>';
-
-  document.getElementById('dlLetter').onclick = () =>
-    letterDocx(draft, F, flagged).then(b => save(b, 'sba_comment_draft_' + stamp() + '.docx', text))
-      .catch(e => alert('The document could not be built: ' + e.message));
-  document.getElementById('showLetter').onclick = () => {
-    const el = document.getElementById('letterText');
-    el.style.display = el.style.display === 'none' ? 'block' : 'none';
-    el.textContent = text;
-  };
-  document.getElementById('copyPrompt').onclick = async (ev) => {
-    try { await navigator.clipboard.writeText(prompt);
-      ev.target.textContent = 'Prompt copied'; }
-    catch (e) {
-      D.pack(D.build([D.para({ runs: [{ t: 'SBA comment \u2014 drafting prompt and figures',
-          b: true, sz: 28 }], after: 200 })].concat(
-        prompt.split('\n').map(l => D.para({ runs: [{ t: l, sz: 20 }], after: 40, line: 250 })))
-        .join(''), {})).then(b => save(b, 'sba_comment_prompt_' + stamp() + '.docx', prompt));
-      ev.target.textContent = 'Downloaded instead';
-    }
-  };
-});
 })();
 </script>
 </body>
